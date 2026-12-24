@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros passos com o DOM</title>
+</head>
+<body>
+    <h1>Estudos com DOM</h1>
+    <p>Olá hoje aprendi como funciona, ao menos um pouco, o <strong>DOM</strong> <br></p>
+    <p class="prece">Me deseje boa sorte<br></p>
+    <!-- Tanto pode ser class ou id ou name -->
+
+    <script>
+        let paragrafo1 = window.document.getElementsByTagName('p')[0]
+        window.document.write("Adm fala: " + paragrafo1.innerHTML) // Pega tudo, o HTML e o CSS
+        window.document.write(paragrafo1.innerHTML) // Pega a semântica(base)
+
+        paragrafo2 = document.getElementsByClassName('prece')[0] // Funciona tanto para id e name, precisa trocar lá em cima
+        paragrafo2.innerHTML = "Mds oq fui fazer de minha vida. " // Alterei o conteúdo do segundo parágrafo
+        document.write(paragrafo2.innerHTML)
+
+        let seletorP = document.querySelector('p.prece') // id -> . , e para class -> #
+        seletorP.innerText = "Agr tudo faz sentido, agr eu entendi"
+        document.write(seletorP.innerHTML)
+    </script>
+</body>
+</html>
