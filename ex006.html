@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+</head>
+<body>
+    <h1>Aperte o botão</h1>
+
+    <button style="background-color: chartreuse;" class="botao" onclick="clicar()">
+        Olá!
+    </button>
+
+    <script>
+        let botao = document.getElementsByClassName('botao')[0]
+
+        botao.addEventListener('mouseenter', entrar)
+        botao.addEventListener('mouseout', sair)
+
+        function sair(){
+            botao.innerHTML = "Não saia!!!"
+        }
+
+        function entrar(){
+            botao.innerHTML = "Me aperte"
+        }
+
+        function clicar(){
+            botao.innerHTML = "Com muita força não, quer me esmagar"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somando Números</title>
+</head>
+<body>
+    <h1>Somando Valores</h1>
+    <input type="number" name="txt1" id="txt1"> +
+    <input type="number" name="txt2" id="txt2">
+    <input type="button" value="Somar" id="botao">
+    <div id="final">...</div>
+
+    <script>
+        let botao = document.getElementById('botao')
+        botao.addEventListener('click', somar)
+
+        function somar(){
+            let n1 = document.getElementById('txt1')
+            var convertidoN1 = Number(n1.value)
+            let n2 = document.getElementById('txt2')
+            var convertidoN2 = Number(n2.value)
+            let resultado = convertidoN1 + convertidoN2
+            let respostaFinal = `Esse é o resultado da soma: ${resultado}`
+            let divResposta = document.getElementById('final')
+            divResposta.innerHTML = respostaFinal
+        }
+    </script>
+</body>
+</html>
