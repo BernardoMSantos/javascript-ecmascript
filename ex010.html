@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detran</title>
+</head>
+<body>
+    <!-- Exercício 008 em HTML -->
+    <h1>Sistemas de Multas</h1>
+    Digite sua velocidade: <input type="number" name="velo" id="velo">KM/h
+    <button class="botao">Verificar</button>
+    <p id="resposta"></p>
+    <p id="mensagem"></p>
+    
+    <script>
+        let botao = document.querySelector('button.botao')
+        botao.addEventListener('click', verificar)
+        
+        function verificar(){
+            let resposta = document.querySelector('p#resposta')
+            let mensagem = document.querySelector('p#mensagem')
+            let velocidade = document.getElementById('velo')
+            velocidade = Number(velocidade.value)
+            resposta.innerHTML = `Sua velocidade é: ${velocidade}`
+
+            if (velocidade > 60){
+                resposta.innerHTML += `<br>Você será multado por excesso de velocidade, ${velocidade}KM/h.`
+            } 
+            
+            mensagem.innerHTML = 'Use cinto de segurança'
+        }
+ 
+    </script>
+</body>
+</html>
