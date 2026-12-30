@@ -1,1 +1,31 @@
-ADM: Ainda nn fiz
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identificador de regionalidade</title>
+</head>
+<body>
+    <h1>Regionalidade</h1>
+    Digite o país que você está: <input type="text" name="paisTxt" id="paisTxt">
+    <button id="botao">Verificar</button>
+    <p id="resultado">Resultado: </p>
+
+    <script>
+        
+        let paisTag = document.querySelector('input#paisTxt')
+        let pais = paisTag.value
+        let p = document.getElementById('resultado')
+        let botao = document.querySelector('button#botao')
+        botao.addEventListener('click', verificar)
+
+        function verificar(){ // Tá dando erro aq eu acho
+            if (pais != "Brasil"){
+                p.innerText += "Você é estrangeiro"
+            }else{
+                p.innerText += "Você é brasileiro!!! Vamo Brasil!"
+            } 
+        }
+    </script>
+</body>
+</html>
